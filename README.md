@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rare_pike_5583), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Total Engineering Cost Allocation](./practice/sql/total-engineering-cost-allocation) | SQL | Easy | 2026-11-29 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-11-29 |
 | [Pipeline Run History](./practice/sql/pipeline-run-history) | SQL | Easy | 2026-11-29 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Easy | 2026-11-28 |
