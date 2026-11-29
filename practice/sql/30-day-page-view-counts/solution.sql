@@ -1,6 +1,7 @@
-SELECT user_id, count(*) as total_views FROM page_views 
-where viewed_at >='2025-01-01 00:00:00'
-and viewed_at < '2025-12-29 00:00:00'
-group by user_id
-order by user_id
-limit 4
+SELECT
+  user_id,
+  COUNT(*) AS total_views
+FROM page_views
+WHERE viewed_at >= '2025-01-01 00:00:00'
+  AND viewed_at < '2025-12-29 00:00:00'
+GROUP BY user_id
