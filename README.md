@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rare_pike_5583), committed
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-11-29 |
 | [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-11-29 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-11-28 |
-| [Top Accuracy Model](./practice/sql/top-accuracy-model) | SQL | Hard | 2026-11-27 |
+| [No Middle Ground](./practice/sql/no-middle-ground) | SQL | Hard | 2026-11-27 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-11-27 |
 
 <!-- datadriven:index:end -->
