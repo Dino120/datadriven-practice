@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rare_pike_5583), committed
 | [Pipeline Run History](./practice/sql/pipeline-run-history) | SQL | Medium | 2026-11-29 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-11-28 |
 | [Top Accuracy Model](./practice/sql/top-accuracy-model) | SQL | Hard | 2026-11-27 |
-| [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Medium | 2026-11-27 |
+| [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-11-27 |
 
 <!-- datadriven:index:end -->
 
