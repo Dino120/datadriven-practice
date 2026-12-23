@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rare_pike_5583), committed
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-11-29 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-11-29 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-11-29 |
-| [Total Engineering Cost Allocation](./practice/sql/total-engineering-cost-allocation) | SQL | Easy | 2026-11-29 |
+| [The Whole Tab](./practice/sql/the-whole-tab) | SQL | Easy | 2026-11-29 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-11-29 |
 | [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-11-29 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-11-28 |
